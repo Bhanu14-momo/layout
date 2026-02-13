@@ -1,0 +1,162 @@
+    <!DOCTYPE html>
+    <html>
+        <head>
+            <title>Nested layouts</title>
+        </head>
+        <style>
+        *{
+        margin:0;
+        padding:0;
+        box-sizing: border-box;
+         
+        }
+        .card{
+            width: 150px;
+            margin: 50px 10px 0 30px;
+            font-family: Arial, Helvetica, sans-serif; 
+        }
+        .img-card{
+            width: 150px;
+        }
+        .channel{
+            width: 100%;
+            display: block;
+        }
+        .info{
+            background-color:white;
+            padding:8px;
+            box-shadow: 5px 5px 10px rgba(0,0,0,0.3);
+            
+            
+        }
+        .img-title{
+            font-weight: bold;
+            font-size: 14px;
+            margin-bottom: 6px;
+        }
+        .img-des{
+            width: 20px;   
+        }
+        .des-1{
+            border-radius: 50px;
+            width: 100%;
+            object-fit: cover;   
+        }
+        .txt{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            color: #606060;
+             
+        }
+        .img-title p,
+        .txt p{
+            margin: 0;
+        }
+        .btn{
+            margin:1px;
+            text-align: center;
+            display: block;
+            
+        }
+        button{
+            
+            border: none;
+            background-color: rgba(10, 10, 230, 0.769);
+            color: #f3f3f3;
+            padding:8px;
+            border-radius: 2px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .main{
+            display: flex;
+            background-color: cornflowerblue;
+            width: 600px;
+            min-height:300px;
+            align-items: center;
+            justify-content: center;
+            margin: 20px auto;
+        }
+        .a-grid{
+            display: grid;
+            grid-template-columns: 30px 1fr;
+            align-items: center;
+        }
+        
+
+        </style>
+        <body>
+            <div class="main">
+            <!---1-->
+            <div class="card">
+                <div class="img-card">
+                    <img src="thumbnail-1.webp" class="channel">
+                </div>
+                <div class="info">
+                    <div class="img-title">
+                        <p>Oliver</p>
+                    </div>
+                    <div class="a-grid">
+                    <div class="img-des">
+                        <img src="channel-11.jpeg" class="des-1">
+                    </div>
+                    <div class="txt">
+                        <p>2 manual friends</p>
+                    </div>
+                    </div>
+                    <div class="btn">
+                        <button>Add Friend</button>
+                    </div>
+                </div>
+            </div>
+
+            <!---2-->
+
+            <div class="card">
+                <div class="img-card">
+                    <img src="thumbnail-2.webp" class="channel">
+                </div>
+                <div class="info">
+                    <div class="img-title">
+                        <p>Mimi</p>
+                    </div>
+                    <div class="a-grid">
+                    <div class="img-des">
+                        <img src="channel-12.jpeg" class="des-1">
+                    </div>
+                    <div class="txt">
+                        <p>4 manual friends</p>
+                    </div>
+                    </div>
+                    <div class="btn">
+                        <button>Add Friend</button>
+                    </div>
+                </div>
+            </div>
+
+            <!----3-->
+
+            <div class="card">
+                <div class="img-card">
+                    <img src="thumbnail-8.webp" class="channel">
+                </div>
+                <div class="info">
+                    <div class="img-title">
+                        <p>Rex</p>
+                    </div>
+                    <div class="a-grid">
+                    <div class="img-des">
+                        <img src="channel-3.jpeg" class="des-1">
+                    </div>
+                    <div class="txt">
+                        <p>8 manual friends</p>
+                    </div>
+                    </div>
+                    <div class="btn">
+                        <button>Add Friend</button>
+                    </div>
+                </div>
+            </div>
+            </div>
+
+        </body>
+    </html>
